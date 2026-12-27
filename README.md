@@ -23,7 +23,7 @@
 
 Seven days of light, told as a rite, a law and a thing that was made. Play any verse, trace a sigil, click a map of sound in sand. The machine that helped make it keeps four logs, and they write themselves in the margin while you read.
 
-[**Enter**](https://dgrapov.github.io/dKoan/posts/lighten-unprison/)
+[**Enter**](https://dgrapov.github.io/dKoan/posts/lighten-unprison/) &nbsp;·&nbsp; [**Watch the film**](https://youtu.be/yqmFIh7SEYg)
 
 </td>
 </tr>
